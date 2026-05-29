@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>武汉革命博物馆 1927</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/style.css?v=10">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        wood: '#4A3F30',
+                        paper: '#F5E6C8',
+                        seal: '#C43030',
+                        cork: '#A89880',
+                        frame: '#5D4538',
+                        ink: '#3D2B1F',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body>
+
+<svg class="noise-overlay" xmlns="http://www.w3.org/2000/svg">
+    <filter id="noiseFilter">
+        <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+    </filter>
+    <rect width="100%" height="100%" filter="url(#noiseFilter)"/>
+</svg>
+
+<!-- ==================== 入口区 ==================== -->
+<div id="entrance" class="view active items-center justify-center" style="background: #2A2218;">
+    <!-- 深层背景：暗夜木桌 -->
+    <div class="absolute inset-0" style="
+        background:
+            repeating-linear-gradient(92deg, transparent, transparent 3px, rgba(120,80,30,0.05) 3px, rgba(120,80,30,0.05) 5px),
+            repeating-linear-gradient(2deg, transparent, transparent 12px, rgba(90,55,15,0.04) 12px, rgba(90,55,15,0.04) 14px),
+            linear-gradient(180deg, #3A3228 0%, #2E2820 40%, #2A2218 100%);
+    "></div>
+
+    <!-- 台灯光锥 -->
+    <div class="lamp-flicker absolute inset-0 pointer-events-none" style="
+        background:
+            radial-gradient(ellipse 60% 70% at 50% 35%, rgba(255,200,100,0.12) 0%, rgba(255,180,80,0.04) 40%, transparent 70%),
+            radial-gradient(ellipse 40% 35% at 50% 30%, rgba(255,220,150,0.08) 0%, transparent 60%),
+            radial-gradient(ellipse 80% 80% at 50% 40%, rgba(255,180,80,0.03) 0%, transparent 60%);
+    "></div>
+
+    <!-- 可见光锥 -->
+    <div class="absolute pointer-events-none" style="
+        top: 0; left: 25%; right: 25%; height: 75%;
+        background: linear-gradient(180deg, rgba(255,200,100,0.035) 0%, rgba(255,180,80,0.015) 50%, transparent 100%);
+        clip-path: polygon(40% 0%, 60% 0%, 100% 100%, 0% 100%);
+    "></div>
+
+    <!-- 桌面边缘暗角 -->
+    <div class="absolute inset-0 pointer-events-none" style="
+        background: radial-gradient(ellipse at 50% 50%, transparent 40%, rgba(0,0,0,0.4) 100%);
+    "></div>
+
+    <!-- 散落文件装饰（左下角） -->
+    <div class="absolute pointer-events-none" style="bottom: 8%; left: 5%; transform: rotate(-12deg); opacity: 0.4;">
+        <div style="width: 160px; height: 200px; background: linear-gradient(145deg, #C4B590, #B8A880); box-shadow: 2px 3px 8px rgba(0,0,0,0.3);"></div>
+    </div>
+    <div class="absolute pointer-events-none" style="bottom: 12%; left: 10%; transform: rotate(5deg); opacity: 0.18;">
+        <div style="width: 140px; height: 180px; background: linear-gradient(145deg, #D4C5A0, #C4B590); box-shadow: 2px 3px 8px rgba(0,0,0,0.3);"></div>
+    </div>
+
+    <!-- 散落文件装饰（右上角） -->
+    <div class="absolute pointer-events-none" style="top: 10%; right: 8%; transform: rotate(8deg); opacity: 0.15;">
+        <div style="width: 120px; height: 160px; background: linear-gradient(145deg, #C4B590, #B8A880); box-shadow: 2px 3px 8px rgba(0,0,0,0.3);"></div>
+    </div>
+
+    <!-- 钢笔装饰 -->
+    <div class="absolute pointer-events-none" style="top: 25%; right: 15%; transform: rotate(35deg); opacity: 0.2;">
+        <div style="width: 120px; height: 6px; background: linear-gradient(90deg, #2C1810, #1A0F08, #2C1810); border-radius: 2px;"></div>
+        <div style="width: 0; height: 0; border-top: 3px solid transparent; border-bottom: 3px solid transparent; border-left: 12px solid #1A0F08; position: absolute; left: -12px; top: 0;"></div>
+    </div>
+
+    <!-- 旧报纸（左侧） -->
+    <div class="absolute pointer-events-none" style="bottom: 15%; left: 3%; transform: rotate(-8deg); opacity: 0.22;">
+        <div style="width: 180px; height: 240px; background: linear-gradient(160deg, #D8C8A0, #C8B890); box-shadow: 2px 3px 10px rgba(0,0,0,0.3); position: relative; overflow: hidden;">
+            <div style="padding: 12px;">
+                <div style="width: 55%; height: 5px; background: rgba(92,61,46,0.2); margin-bottom: 6px;"></div>
+                <div style="width: 80%; height: 3px; background: rgba(92,61,46,0.1); margin-bottom: 4px;"></div>
+                <div style="width: 70%; height: 3px; background: rgba(92,61,46,0.1); margin-bottom: 4px;"></div>
+                <div style="width: 75%; height: 3px; background: rgba(92,61,46,0.1); margin-bottom: 4px;"></div>
+                <div style="width: 50%; height: 3px; background: rgba(92,61,46,0.1); margin-bottom: 10px;"></div>
+                <div style="width: 85%; height: 3px; background: rgba(92,61,46,0.08); margin-bottom: 4px;"></div>
+                <div style="width: 65%; height: 3px; background: rgba(92,61,46,0.08); margin-bottom: 4px;"></div>
+                <div style="width: 78%; height: 3px; background: rgba(92,61,46,0.08); margin-bottom: 4px;"></div>
+                <div style="width: 55%; height: 3px; background: rgba(92,61,46,0.08); margin-bottom: 10px;"></div>
+                <div style="width: 80%; height: 3px; background: rgba(92,61,46,0.06); margin-bottom: 4px;"></div>
+                <div style="width: 70%; height: 3px; background: rgba(92,61,46,0.06); margin-bottom: 4px;"></div>
+                <div style="width: 60%; height: 3px; background: rgba(92,61,46,0.06);"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 明信片（右下） -->
+    <div class="absolute pointer-events-none" style="bottom: 10%; right: 5%; transform: rotate(6deg); opacity: 0.18;">
+        <div style="width: 150px; height: 95px; background: linear-gradient(135deg, #C8B898, #B8A888); box-shadow: 2px 3px 8px rgba(0,0,0,0.3); position: relative; overflow: hidden; border: 1px solid rgba(92,61,46,0.12);">
+            <div style="position: absolute; top: 8px; right: 8px; width: 30px; height: 24px; border: 1px solid rgba(92,61,46,0.18); background: rgba(196,48,48,0.12);"></div>
+            <div style="padding: 10px;">
+                <div style="width: 50%; height: 2px; background: rgba(92,61,46,0.12); margin-bottom: 5px;"></div>
+                <div style="width: 40%; height: 2px; background: rgba(92,61,46,0.1); margin-bottom: 5px;"></div>
+                <div style="width: 55%; height: 2px; background: rgba(92,61,46,0.1); margin-bottom: 5px;"></div>
+                <div style="width: 35%; height: 2px; background: rgba(92,61,46,0.08);"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 墨水台（左中） -->
+    <div class="absolute pointer-events-none" style="bottom: 38%; left: 8%; transform: rotate(-3deg); opacity: 0.28;">
+        <div style="width: 44px; height: 30px; background: linear-gradient(180deg, #2A2020, #1A1010); border-radius: 3px 3px 6px 6px; box-shadow: 1px 2px 6px rgba(0,0,0,0.4); position: relative;">
+            <div style="position: absolute; top: -3px; left: 50%; transform: translateX(-50%); width: 18px; height: 5px; background: linear-gradient(180deg, #1A0F08, #0D0805); border-radius: 2px;"></div>
+            <div style="position: absolute; top: 5px; left: 50%; transform: translateX(-50%); width: 12px; height: 12px; background: radial-gradient(circle, rgba(20,10,40,0.9), rgba(10,5,20,0.95)); border-radius: 50%; box-shadow: inset 0 1px 2px rgba(100,80,150,0.2);"></div>
+        </div>
+    </div>
+
+    <!-- 封蜡印章（右侧） -->
+    <div class="absolute pointer-events-none" style="top: 42%; right: 10%; transform: rotate(15deg); opacity: 0.16;">
+        <div style="width: 38px; height: 38px; border-radius: 50%; background: radial-gradient(circle at 40% 40%, #C43030, #8B1A1A); box-shadow: 1px 2px 6px rgba(0,0,0,0.3); border: 1.5px solid rgba(139,26,26,0.4); position: relative;">
+            <div style="position: absolute; inset: 4px; border: 1px solid rgba(255,255,255,0.1); border-radius: 50%;"></div>
+        </div>
+    </div>
+
+    <!-- 老花镜（左下） -->
+    <div class="absolute pointer-events-none" style="bottom: 24%; left: 16%; transform: rotate(-20deg); opacity: 0.12;">
+        <svg width="80" height="30" viewBox="0 0 80 30">
+            <circle cx="20" cy="15" r="11" fill="none" stroke="#8B7355" stroke-width="1.5" opacity="0.7"/>
+            <circle cx="60" cy="15" r="11" fill="none" stroke="#8B7355" stroke-width="1.5" opacity="0.7"/>
+            <path d="M 31 14 Q 40 10 49 14" fill="none" stroke="#8B7355" stroke-width="1" opacity="0.5"/>
+            <line x1="9" y1="14" x2="2" y2="10" stroke="#8B7355" stroke-width="1" opacity="0.4"/>
+            <line x1="71" y1="14" x2="78" y2="10" stroke="#8B7355" stroke-width="1" opacity="0.4"/>
+        </svg>
+    </div>
+
+    <div class="relative z-10 flex flex-col items-center">
+        <!-- 档案袋 -->
+        <div id="file-folder" class="relative entrance-reveal" style="width: 510px; height: 660px; perspective: 800px; opacity: 0; transform: translateY(30px) scale(0.88); margin: 24px;">
+            <!-- 档案袋主体 -->
+            <div class="absolute inset-0" style="
+                background: linear-gradient(170deg, #D9C89E 0%, #CDBF8F 25%, #C4B582 50%, #BBAE78 75%, #B0A36C 100%);
+                box-shadow:
+                    0 2px 4px rgba(0,0,0,0.3),
+                    0 8px 16px rgba(0,0,0,0.3),
+                    0 20px 40px rgba(0,0,0,0.4),
+                    inset 0 1px 0 rgba(255,255,255,0.15),
+                    inset 0 -2px 4px rgba(0,0,0,0.1);
+                border-radius: 2px;
+            ">
+                <!-- 牛皮纸纹理叠加 -->
+                <div class="absolute inset-0" style="
+                    background:
+                        repeating-linear-gradient(0deg, transparent, transparent 1px, rgba(139,100,50,0.03) 1px, rgba(139,100,50,0.03) 2px),
+                        repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(100,70,30,0.02) 2px, rgba(100,70,30,0.02) 3px);
+                    border-radius: 2px;
+                "></div>
+
+                <!-- 左侧装订线 -->
+                <div class="absolute" style="left: 28px; top: 20px; bottom: 20px; width: 1px; background: rgba(92,61,46,0.25);"></div>
+                <div class="absolute" style="left: 32px; top: 20px; bottom: 20px; width: 1px; background: rgba(92,61,46,0.15);"></div>
+
+                <!-- 装订孔 -->
+                <div class="absolute" style="left: 26px; top: 80px; width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid rgba(92,61,46,0.3); background: rgba(180,160,120,0.5);"></div>
+                <div class="absolute" style="left: 26px; top: 200px; width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid rgba(92,61,46,0.3); background: rgba(180,160,120,0.5);"></div>
+                <div class="absolute" style="left: 26px; top: 320px; width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid rgba(92,61,46,0.3); background: rgba(180,160,120,0.5);"></div>
+
+                <!-- 顶部翻盖 -->
+                <div class="absolute" style="top: -60px; left: 0; right: 0; height: 70px; transform-origin: bottom center; transform: rotateX(-8deg);
+                    background: linear-gradient(180deg, #C4B582 0%, #CDBF8F 60%, #BBAE78 100%);
+                    box-shadow: 0 -2px 8px rgba(0,0,0,0.2), inset 0 2px 0 rgba(255,255,255,0.1);
+                    border-radius: 2px 2px 0 0;
+                    border-bottom: 2px solid rgba(92,61,46,0.15);
+                ">
+                    <!-- 翻盖折痕 -->
+                    <div class="absolute" style="bottom: 0; left: 0; right: 0; height: 3px; background: linear-gradient(180deg, rgba(0,0,0,0.08), transparent);"></div>
+                </div>
+
+                <!-- 红色分类条 -->
+                <div class="absolute" style="top: 20px; left: 50px; right: 20px; height: 32px; background: var(--seal-red); opacity: 0.9; border-radius: 1px;">
+                    <div class="flex items-center justify-center h-full">
+                        <span class="font-title text-white text-sm tracking-[0.2em]" style="text-shadow: 0 1px 2px rgba(0,0,0,0.3);">不忘初心 牢记使命</span>
+                    </div>
+                </div>
+
+                <!-- 档案编号栏 -->
+                <div class="absolute" style="top: 68px; left: 50px; right: 20px;">
+                    <div class="flex items-baseline gap-2 mb-2">
+                        <span class="font-typewriter text-sm" style="color: rgba(61,43,31,0.6);">档案编号</span>
+                        <span class="font-typewriter text-base" style="color: var(--ink-brown); border-bottom: 1px solid rgba(92,61,46,0.3); padding: 0 8px;">WH-1927-001</span>
+                    </div>
+                    <div class="flex items-baseline gap-2 mb-2">
+                        <span class="font-typewriter text-sm" style="color: rgba(61,43,31,0.6);">密　　级</span>
+                        <span class="font-typewriter text-base font-bold" style="color: var(--seal-red); border-bottom: 1px solid rgba(92,61,46,0.3); padding: 0 8px;">绝密</span>
+                    </div>
+                    <div class="flex items-baseline gap-2">
+                        <span class="font-typewriter text-sm" style="color: rgba(61,43,31,0.6);">保管期限</span>
+                        <span class="font-typewriter text-base" style="color: var(--ink-brown); border-bottom: 1px solid rgba(92,61,46,0.3); padding: 0 8px;">永久</span>
+                    </div>
+                </div>
+
+                <!-- 分隔线 -->
+                <div class="absolute" style="top: 155px; left: 50px; right: 20px; height: 1px; background: rgba(92,61,46,0.2);"></div>
+
+                <!-- 案卷标题栏 -->
+                <div class="absolute" style="top: 170px; left: 50px; right: 20px;">
+                    <div class="font-typewriter text-sm mb-2" style="color: rgba(61,43,31,0.5);">案卷题名</div>
+                    <div class="font-title text-xl leading-relaxed" style="color: var(--ink-brown); letter-spacing: 0.05em;">
+                        武汉革命博物馆<br>探访调查卷宗
+                    </div>
+                    <div class="font-typewriter text-sm mt-3" style="color: rgba(61,43,31,0.5);">
+                        <span>1927 · 风云抉择</span>
+                    </div>
+                </div>
+
+                <!-- 底部信息栏 -->
+                <div class="absolute" style="bottom: 20px; left: 50px; right: 20px;">
+                    <div class="flex justify-between font-typewriter text-sm" style="color: rgba(61,43,31,0.5);">
+                        <span>制作：电气2508班 bdbks小组</span>
+                        <span>页数：5</span>
+                    </div>
+                </div>
+
+                <!-- 扣眼（右侧中间） -->
+                <div class="absolute" style="right: 30px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; border-radius: 50%; border: 2px solid rgba(92,61,46,0.4); background: rgba(160,140,100,0.4);"></div>
+
+                <!-- 麻绳（穿过扣眼） -->
+                <div class="absolute" style="right: 22px; top: 50%; transform: translateY(-50%); width: 30px; height: 30px;">
+                    <svg viewBox="0 0 30 30" style="width: 100%; height: 100%;">
+                        <path d="M 8 15 Q 15 5 22 15 Q 15 25 8 15" stroke="#8B7355" stroke-width="2" fill="none" opacity="0.6"/>
+                        <path d="M 10 15 Q 15 8 20 15 Q 15 22 10 15" stroke="#A0896B" stroke-width="1.5" fill="none" opacity="0.4"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- 印章按钮 -->
+            <button id="seal-btn" class="stamp absolute cursor-pointer z-20 seal-breathe" style="
+                width: 90px; height: 90px; font-size: 1.1rem;
+                bottom: 80px; right: 50px;
+            ">
+                勘读
+            </button>
+        </div>
+
+        <!-- 密码锁面板 -->
+        <div id="lock-panel" class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-30 flex-col items-center" style="display: none;">
+            <!-- 锁体 -->
+            <div class="relative" style="width: 280px; height: 340px;">
+                <!-- 金属锁壳 -->
+                <div class="absolute inset-0 rounded-2xl" style="
+                    background: linear-gradient(160deg, #3A3A3A 0%, #2A2A2A 30%, #1E1E1E 60%, #2A2A2A 100%);
+                    box-shadow:
+                        0 0 0 3px #444,
+                        0 0 0 5px #222,
+                        0 15px 50px rgba(0,0,0,0.8),
+                        inset 0 1px 0 rgba(255,255,255,0.08);
+                    border-radius: 20px;
+                ">
+                    <!-- 金属拉丝纹理 -->
+                    <div class="absolute inset-0 rounded-[20px]" style="
+                        background: repeating-linear-gradient(90deg, transparent, transparent 1px, rgba(255,255,255,0.015) 1px, rgba(255,255,255,0.015) 2px);
+                    "></div>
+
+                    <!-- 品牌铭牌 -->
+                    <div class="absolute top-5 left-1/2 -translate-x-1/2 text-center">
+                        <div class="font-typewriter text-xs tracking-[0.4em]" style="color: #888;">VAULT-LOCK</div>
+                        <div class="w-16 h-px mx-auto mt-1" style="background: linear-gradient(90deg, transparent, #555, transparent);"></div>
+                    </div>
+
+                    <!-- 转盘区域 -->
+                    <div class="absolute" style="top: 55px; left: 50%; transform: translateX(-50%);">
+                        <div id="combo-dial" class="relative cursor-grab active:cursor-grabbing select-none" style="width: 180px; height: 180px; touch-action: none;">
+                            <!-- 转盘外圈 -->
+                            <div class="absolute inset-0 rounded-full" style="
+                                background: conic-gradient(from 0deg, #555, #3a3a3a, #555, #3a3a3a, #555, #3a3a3a, #555, #3a3a3a, #555);
+                                box-shadow:
+                                    0 2px 8px rgba(0,0,0,0.5),
+                                    inset 0 2px 4px rgba(255,255,255,0.08),
+                                    inset 0 -2px 4px rgba(0,0,0,0.3);
+                            ">
+                                <!-- 刻度标记（JS生成） -->
+                                <div id="dial-ticks" class="absolute inset-0"></div>
+                            </div>
+
+                            <!-- 转盘内圈 -->
+                            <div class="absolute rounded-full" style="
+                                top: 25px; left: 25px; right: 25px; bottom: 25px;
+                                background: linear-gradient(145deg, #4A4A4A 0%, #333 50%, #4A4A4A 100%);
+                                box-shadow: inset 0 2px 6px rgba(0,0,0,0.4), inset 0 -1px 2px rgba(255,255,255,0.05);
+                            ">
+                                <!-- 中心数字显示 -->
+                                <div class="absolute inset-0 flex items-center justify-center">
+                                    <div id="dial-number" class="font-typewriter text-5xl font-bold" style="color: #E8DCC8; text-shadow: 0 0 10px rgba(232,220,200,0.3);">0</div>
+                                </div>
+                            </div>
+
+                            <!-- 金属高光 -->
+                            <div class="absolute inset-0 rounded-full pointer-events-none" style="
+                                background: conic-gradient(from 200deg, transparent 0%, rgba(255,255,255,0.06) 10%, transparent 20%);
+                            "></div>
+                        </div>
+
+                        <!-- 指针（固定在转盘上方） -->
+                        <div class="absolute" style="top: -14px; left: 50%; transform: translateX(-50%); z-index: 10;">
+                            <div style="width: 0; height: 0; border-left: 8px solid transparent; border-right: 8px solid transparent; border-top: 14px solid var(--seal-red); filter: drop-shadow(0 2px 3px rgba(0,0,0,0.5));"></div>
+                        </div>
+                    </div>
+
+                    <!-- 当前密码显示 -->
+                    <div class="absolute" style="bottom: 75px; left: 50%; transform: translateX(-50%);">
+                        <div class="flex gap-2">
+                            <div class="lock-digit w-10 h-12 flex items-center justify-center rounded font-typewriter text-2xl" style="background: linear-gradient(180deg, #1a1a1a, #252525, #1a1a1a); color: #E8DCC8; border: 1px solid #444; box-shadow: inset 0 2px 4px rgba(0,0,0,0.5);">0</div>
+                            <div class="lock-digit w-10 h-12 flex items-center justify-center rounded font-typewriter text-2xl" style="background: linear-gradient(180deg, #1a1a1a, #252525, #1a1a1a); color: #E8DCC8; border: 1px solid #444; box-shadow: inset 0 2px 4px rgba(0,0,0,0.5);">0</div>
+                            <div class="lock-digit w-10 h-12 flex items-center justify-center rounded font-typewriter text-2xl" style="background: linear-gradient(180deg, #1a1a1a, #252525, #1a1a1a); color: #E8DCC8; border: 1px solid #444; box-shadow: inset 0 2px 4px rgba(0,0,0,0.5);">0</div>
+                            <div class="lock-digit w-10 h-12 flex items-center justify-center rounded font-typewriter text-2xl" style="background: linear-gradient(180deg, #1a1a1a, #252525, #1a1a1a); color: #E8DCC8; border: 1px solid #444; box-shadow: inset 0 2px 4px rgba(0,0,0,0.5);">0</div>
+                        </div>
+                        <div class="text-center mt-2">
+                            <span class="font-typewriter text-xs" style="color: #555;">第 <span id="dial-position">1</span> 位</span>
+                        </div>
+                    </div>
+
+                    <!-- 解锁按钮 -->
+                    <button id="unlock-btn" class="absolute font-typewriter text-sm tracking-widest px-8 py-2.5 rounded transition-all" style="
+                        bottom: 20px; left: 50%; transform: translateX(-50%);
+                        background: linear-gradient(180deg, #9B2020, #7A1515);
+                        color: #F0D0C0;
+                        border: 1px solid #A52A2A;
+                        box-shadow: 0 3px 10px rgba(139,26,26,0.4), inset 0 1px 0 rgba(255,255,255,0.1);
+                    " onmouseenter="this.style.background='linear-gradient(180deg, #A52A2A, #8B1A1A)'" onmouseleave="this.style.background='linear-gradient(180deg, #9B2020, #7A1515)'">
+                        开 锁
+                    </button>
+
+                    <!-- 锁扣（上方） -->
+                    <div id="lock-shackle" class="absolute" style="top: -30px; left: 50%; transform: translateX(-50%); width: 80px; height: 50px; transition: transform 0.6s cubic-bezier(0.2, 0, 0.2, 1);">
+                        <div style="width: 80px; height: 40px; border: 6px solid #666; border-bottom: none; border-radius: 40px 40px 0 0; background: transparent;
+                            box-shadow: inset 0 3px 6px rgba(255,255,255,0.05), 0 -2px 6px rgba(0,0,0,0.3);
+                        "></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 提示 -->
+            <div class="font-typewriter text-xs mt-5 tracking-wider" style="color: rgba(200,180,140,0.55); animation: blink 2s ease-in-out infinite;">
+                拨动转盘，对准密码 · 风云之年
+            </div>
+        </div>
+
+        <!-- 底部提示 -->
+        <div class="mt-2 font-typewriter text-sm tracking-widest entrance-reveal" style="color: rgba(200,180,140,0.7); opacity: 0; transform: translateY(20px); letter-spacing: 0.15em;">
+            组员：刘圣炜 · 路岩城 · 陈钰霖 · 翁怀韬 · 潘睿希 · 赵奕博
+        </div>
+    </div>
+
+    <!-- 灰尘粒子 -->
+    <div class="absolute inset-0 pointer-events-none overflow-hidden" id="dust-particles"></div>
+</div>
+
+<!-- ==================== 路线串联区 ==================== -->
+<div id="route" class="view wood-bg items-center justify-center p-6 relative overflow-hidden">
+    <div class="scanline"></div>
+
+    <div class="absolute inset-0 pointer-events-none" style="background: radial-gradient(ellipse at 50% 40%, rgba(196,48,48,0.06) 0%, transparent 50%), radial-gradient(ellipse at 50% 50%, transparent 20%, rgba(0,0,0,0.4) 100%);"></div>
+
+    <div class="text-center mb-10 relative z-10">
+        <div class="font-typewriter text-xs tracking-[0.5em] mb-4" style="color: rgba(240,224,192,0.8);">历史征程 风云激荡</div>
+        <h2 class="font-title text-6xl md:text-8xl mb-4" style="color: var(--paper-gold); text-shadow: 0 0 80px rgba(196,48,48,0.35), 0 0 120px rgba(196,48,48,0.1), 0 2px 4px rgba(0,0,0,0.9); letter-spacing: 0.08em;">
+            武漢革命
+        </h2>
+        <h2 class="font-title text-6xl md:text-8xl mb-4" style="color: var(--paper-gold); text-shadow: 0 0 80px rgba(196,48,48,0.35), 0 0 120px rgba(196,48,48,0.1), 0 2px 4px rgba(0,0,0,0.9); letter-spacing: 0.08em;">
+            博物館
+        </h2>
+        <p class="font-typewriter text-xl tracking-[0.5em]" style="color: #A52A2A; text-shadow: 0 0 40px rgba(196,48,48,0.5);">
+            1927 · 牢记历史
+        </p>
+        <div class="route-title-line mx-auto mt-5"></div>
+    </div>
+
+    <div class="cork-board relative z-10 p-8 md:p-10 ml-20" style="min-height: 380px;">
+                <svg class="red-string absolute inset-0 w-full h-full pointer-events-none" style="z-index: 5;">
+                    <path d="M 200 140 Q 350 80 500 140 Q 650 80 800 140" stroke="#C43030" stroke-width="2" fill="none" opacity="0.5"/>
+                    <path d="M 200 140 Q 250 220 350 280 Q 500 340 650 280 Q 750 220 800 140" stroke="#C43030" stroke-width="1.5" fill="none" opacity="0.3"/>
+                    <path d="M 500 140 Q 520 60 540 20" stroke="#C43030" stroke-width="1.5" fill="none" opacity="0.25"/>
+                    <path d="M 200 340 Q 350 280 500 340 Q 650 280 800 340" stroke="#C43030" stroke-width="1.5" fill="none" opacity="0.35"/>
+                </svg>
+
+                <div class="grid grid-cols-2 gap-6 md:gap-8 relative z-10">
+                    <div class="flex justify-center">
+                    <div class="route-card relative cursor-pointer group" data-id="nongjiangsuo" onclick="App.enterDetail('detail-nongjiangsuo')" style="
+                        width: 220px; height: 260px;
+                        background: linear-gradient(145deg, #D4C5A0 0%, #C4B590 100%);
+                        box-shadow: 3px 4px 15px rgba(0,0,0,0.5), 0 15px 30px rgba(0,0,0,0.3);
+                        transform: rotate(-1deg);
+                        --card-rotate: -1deg;
+                        opacity: 0;
+                        animation: cardFlyIn 0.7s 0.3s cubic-bezier(0.2,0,0.2,1) forwards;
+                    ">
+                        <div class="stamp absolute top-3 left-3" style="width: 36px; height: 36px; font-size: 0.5rem;">01</div>
+                        <div class="p-5 pt-14">
+                            <h3 class="font-typewriter text-ink text-base font-bold mb-1">农讲所</h3>
+                            <p class="font-typewriter text-ink text-xs opacity-70">农民运动讲习所旧址</p>
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 p-4">
+                            <p class="card-reveal font-typewriter text-ink text-xs leading-relaxed">
+                                毛泽东主持的中央农民运动讲习所，培养了大批农运骨干
+                            </p>
+                            <div class="card-reveal mt-2 font-typewriter text-xs px-3 py-1 rounded inline-block" style="background: var(--blood); color: #fff;">
+                                进入勘读 →
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+
+                    <div class="flex justify-center">
+                    <div class="route-card relative cursor-pointer group" data-id="jiuju" onclick="App.enterDetail('detail-jiuju')" style="
+                        width: 220px; height: 260px;
+                        background: linear-gradient(145deg, #D4C5A0 0%, #C4B590 100%);
+                        box-shadow: 3px 4px 15px rgba(0,0,0,0.5), 0 15px 30px rgba(0,0,0,0.3);
+                        transform: rotate(0.5deg);
+                        --card-rotate: 0.5deg;
+                        opacity: 0;
+                        animation: cardFlyIn 0.7s 0.5s cubic-bezier(0.2,0,0.2,1) forwards;
+                    ">
+                        <div class="stamp absolute top-3 left-3" style="width: 36px; height: 36px; font-size: 0.5rem;">02</div>
+                        <div class="p-5 pt-14">
+                            <h3 class="font-typewriter text-ink text-base font-bold mb-1">旧居</h3>
+                            <p class="font-typewriter text-ink text-xs opacity-70">毛泽东旧居</p>
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 p-4">
+                            <p class="card-reveal font-typewriter text-ink text-xs leading-relaxed">
+                                毛泽东在武汉的居所，在此撰写了《湖南农民运动考察报告》
+                            </p>
+                            <div class="card-reveal mt-2 font-typewriter text-xs px-3 py-1 rounded inline-block" style="background: var(--blood); color: #fff;">
+                                进入勘读 →
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+
+                    <div class="flex justify-center">
+                    <div class="route-card relative cursor-pointer group" data-id="wuda" onclick="App.enterDetail('detail-wuda')" style="
+                        width: 220px; height: 260px;
+                        background: linear-gradient(145deg, #D4C5A0 0%, #C4B590 100%);
+                        box-shadow: 3px 4px 15px rgba(0,0,0,0.5), 0 15px 30px rgba(0,0,0,0.3);
+                        transform: rotate(-0.8deg);
+                        --card-rotate: -0.8deg;
+                        opacity: 0;
+                        animation: cardFlyIn 0.7s 0.7s cubic-bezier(0.2,0,0.2,1) forwards;
+                    ">
+                        <div class="stamp absolute top-3 left-3" style="width: 36px; height: 36px; font-size: 0.5rem;">03</div>
+                        <div class="p-5 pt-14">
+                            <h3 class="font-typewriter text-ink text-base font-bold mb-1">五大会址</h3>
+                            <p class="font-typewriter text-ink text-xs opacity-70">中共五大会址</p>
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 p-4">
+                            <p class="card-reveal font-typewriter text-ink text-xs leading-relaxed">
+                                中共五大在此召开，首次选举产生中央监察委员会
+                            </p>
+                            <div class="card-reveal mt-2 font-typewriter text-xs px-3 py-1 rounded inline-block" style="background: var(--blood); color: #fff;">
+                                进入勘读 →
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+
+                    <div class="flex justify-center">
+                    <div class="route-card relative cursor-pointer group" data-id="jijian" onclick="App.enterDetail('detail-jijian')" style="
+                        width: 220px; height: 260px;
+                        background: linear-gradient(145deg, #D4C5A0 0%, #C4B590 100%);
+                        box-shadow: 3px 4px 15px rgba(0,0,0,0.5), 0 15px 30px rgba(0,0,0,0.3);
+                        transform: rotate(1deg);
+                        --card-rotate: 1deg;
+                        opacity: 0;
+                        animation: cardFlyIn 0.7s 0.9s cubic-bezier(0.2,0,0.2,1) forwards;
+                    ">
+                        <div class="stamp absolute top-3 left-3" style="width: 36px; height: 36px; font-size: 0.5rem;">04</div>
+                        <div class="p-5 pt-14">
+                            <h3 class="font-typewriter text-ink text-base font-bold mb-1">纪检馆</h3>
+                            <p class="font-typewriter text-ink text-xs opacity-70">纪律建设历史陈列馆</p>
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 p-4">
+                            <p class="card-reveal font-typewriter text-ink text-xs leading-relaxed">
+                                中国共产党纪律建设历史陈列馆，展现百年纪律建设历程
+                            </p>
+                            <div class="card-reveal mt-2 font-typewriter text-xs px-3 py-1 rounded inline-block" style="background: var(--blood); color: #fff;">
+                                进入勘读 →
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </div>
+
+    <button class="mt-6 font-typewriter text-sm px-6 py-2.5 rounded relative z-10 transition-colors" style="color: var(--paper-gold); border: 1px solid rgba(240,224,192,0.4);" onmouseenter="this.style.color='#fff';this.style.borderColor='var(--blood)';this.style.background='var(--blood)'" onmouseleave="this.style.color='var(--paper-gold)';this.style.borderColor='rgba(240,224,192,0.4)';this.style.background='transparent'" onclick="App.switchView('route', 'credits', 'zoom-in')">
+        卷宗归档 →
+    </button>
+</div>
+
+<!-- ==================== 馆区详情：农讲所 ==================== -->
+<div id="detail-nongjiangsuo" class="view paper-bg scrollable">
+    <!-- 全屏时间线排序关卡 -->
+    <div class="timeline-gate fixed inset-0 z-50 flex items-center justify-center" data-id="nongjiangsuo" style="background: #6A5F50;">
+        <div class="max-w-lg mx-auto px-6 text-center">
+            <button class="timeline-exit font-typewriter text-sm mb-6 px-4 py-1.5 rounded transition-colors" style="color: rgba(240,224,192,0.8); border: 1px solid rgba(240,224,192,0.6);" onmouseenter="this.style.color='rgba(240,224,192,0.9)';this.style.borderColor='rgba(240,224,192,0.8)'" onmouseleave="this.style.color='rgba(240,224,192,0.8)';this.style.borderColor='rgba(240,224,192,0.6)'">← 返回路线</button>
+            <div class="stamp mx-auto mb-6" style="width: 60px; height: 60px; font-size: 0.7rem;">01</div>
+            <h2 class="font-title text-2xl mb-2" style="color: var(--paper-gold);">农民运动讲习所旧址</h2>
+            <p class="font-typewriter text-sm mb-8 tracking-wider" style="color: rgba(240,224,192,0.6);">⚡ 情报验证 · 排列正确时间线</p>
+
+            <div class="timeline-item-pool flex flex-wrap gap-3 mb-6 justify-center min-h-[44px]">
+                <div class="timeline-item font-typewriter text-sm px-4 py-2.5 rounded cursor-move" style="background: rgba(240,224,192,0.18); border: 1px solid rgba(240,224,192,0.6); color: var(--paper-gold);" data-order="2" draggable="true">毛泽东主持讲习所</div>
+                <div class="timeline-item font-typewriter text-sm px-4 py-2.5 rounded cursor-move" style="background: rgba(240,224,192,0.18); border: 1px solid rgba(240,224,192,0.6); color: var(--paper-gold);" data-order="0" draggable="true">农讲所创办</div>
+                <div class="timeline-item font-typewriter text-sm px-4 py-2.5 rounded cursor-move" style="background: rgba(240,224,192,0.18); border: 1px solid rgba(240,224,192,0.6); color: var(--paper-gold);" data-order="3" draggable="true">学员毕业奔赴各地</div>
+                <div class="timeline-item font-typewriter text-sm px-4 py-2.5 rounded cursor-move" style="background: rgba(240,224,192,0.18); border: 1px solid rgba(240,224,192,0.6); color: var(--paper-gold);" data-order="1" draggable="true">招收全国学员</div>
+            </div>
+            <div class="flex items-center gap-2 mb-6 max-w-md mx-auto">
+                <div class="h-0.5 flex-1" style="background: var(--blood); opacity: 0.4;"></div>
+                <span class="font-typewriter text-xs" style="color: var(--blood); opacity: 0.6;">早 → 晚</span>
+                <div class="h-0.5 flex-1" style="background: var(--blood); opacity: 0.4;"></div>
+            </div>
+            <div class="flex gap-3 mb-6 max-w-md mx-auto">
+                <div class="timeline-slot flex-1 min-h-[48px] rounded" style="border: 2px dashed rgba(240,224,192,0.6);"></div>
+                <div class="timeline-slot flex-1 min-h-[48px] rounded" style="border: 2px dashed rgba(240,224,192,0.6);"></div>
+                <div class="timeline-slot flex-1 min-h-[48px] rounded" style="border: 2px dashed rgba(240,224,192,0.6);"></div>
+                <div class="timeline-slot flex-1 min-h-[48px] rounded" style="border: 2px dashed rgba(240,224,192,0.6);"></div>
+            </div>
+            <button class="timeline-submit font-typewriter text-sm px-6 py-2 rounded" style="background: var(--blood); color: #fff;">提交验证</button>
+            <div class="timeline-result font-typewriter text-sm mt-4" style="min-height: 24px;"></div>
+        </div>
+    </div>
+
+    <div class="polaroid animate-in" style="right: 3%; top: 12%; width: 180px; --polaroid-rotate: rotate(-3deg); transform: rotate(-3deg);">
+        <div class="polaroid-tape"></div>
+        <img src="./images/nongjiangsuo/nongjiangsuo.jpg" alt="农讲所" style="height: 130px;">
+        <div class="polaroid-caption">农讲所旧址</div>
+    </div>
+    <div class="side-decoration" style="left: 8px;">
+        <svg width="24" height="200" viewBox="0 0 24 200"><line x1="12" y1="0" x2="12" y2="200" stroke="#C43030" stroke-width="1" stroke-dasharray="4 8"/></svg>
+    </div>
+    <div class="side-decoration" style="right: 8px;">
+        <svg width="24" height="200" viewBox="0 0 24 200"><line x1="12" y1="0" x2="12" y2="200" stroke="#C43030" stroke-width="1" stroke-dasharray="4 8"/></svg>
+    </div>
+    <div class="corner-stamp" style="left: 12px; top: 60px;">WH-1927-001</div>
+    <div class="corner-stamp" style="right: 12px; bottom: 60px; transform: rotate(90deg);">绝密 · TOP SECRET</div>
+
+    <!-- 顶栏 -->
+    <div class="detail-bar detail-bar-top fixed top-0 left-0 right-0 z-40 flex items-center justify-between px-6 py-3">
+        <button class="detail-exit font-typewriter text-sm px-3 py-1 rounded transition-colors" style="color: var(--blood);">← 退出</button>
+        <span class="font-typewriter text-xs" style="color: rgba(240,224,192,0.8);">卷宗 01 / 04</span>
+    </div>
+
+    <!-- 第一屏：案卷摘要 -->
+    <div class="flex-1 max-w-5xl mx-auto w-full px-8 pr-52 pt-8 pb-16 relative z-10 scroll-section">
+        <div class="file-header p-5 mb-6 flex items-start justify-between">
+            <div>
+                <div class="classification-bar mb-3">不忘初心 牢记使命</div>
+                <h2 class="font-title text-2xl mb-1" style="color: var(--ink-brown);">农民运动讲习所旧址</h2>
+            </div>
+            <div class="stamp flex-shrink-0" style="width: 56px; height: 56px; font-size: 0.65rem;">01</div>
+        </div>
+        <div class="detail-section p-5">
+            <h3 class="font-typewriter text-xs mb-3 tracking-wider" style="color: var(--blood);">案卷摘要</h3>
+            <div class="summary-text">
+                <p>1927年春，大革命浪潮席卷全国，武汉成为革命的中心。随着农民运动的蓬勃发展，对农民运动是<span class="keyword-mark">“糟得很”</span>还是<span class="keyword-mark">“好得很”</span>的争论也日益激烈。正是在这样的历史关头，武昌中央农民运动讲习所应运而生。它不仅是第一次国共合作时期为培养农运骨干而设立的重要机构，更是在毛泽东等人的实际主持下，成为将马克思主义理论与中国农民运动具体实践相结合的光辉典范。<span class="margin-note">核心论断</span>本报告将依据史料，还原这段波澜壮阔的历史，探讨其如何为中国革命播下星星之火。</p>
+            </div>
+        </div>
+        <div class="text-center mt-8">
+            <div class="inline-flex items-center gap-2 chalk-text-dim font-typewriter text-xs" style="color: rgba(61,43,31,0.4);">
+                <span>滚动查看物证影像 →</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="animation: bounce 2s infinite;"><path d="M8 2v10M4 8l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+        </div>
+    </div>
+
+    <!-- 第二屏：小黑板照片板 -->
+    <div class="w-full px-4 md:px-8 py-8 scroll-section-blackboard">
+        <div class="blackboard p-6 md:p-10 relative">
+            <h3 class="font-handwrite text-xl md:text-2xl mb-2 chalk-text relative z-10">物证影像</h3>
+            <div class="w-16 h-0.5 mb-6 chalk-line border-b-2 relative z-10"></div>
+            <div class="flex flex-wrap gap-5 justify-center relative z-10">
+                <div class="board-photo relative cursor-pointer" style="transform: rotate(-2deg);" data-src="./images/nongjiangsuo/gate.jpg" data-title="农讲所大门" data-desc="时任中共中央农民运动委员会书记的毛泽东，在1926年11月制定的《目前农运计划》中，明确提出了“在武昌开办农民运动讲习所”的战略构想。他的倡议获得了国民党左派和党内同志的广泛支持。">
+                    <div class="pin pin-red"></div>
+                    <div class="bg-white p-2 pb-10 shadow-lg"><img src="./images/nongjiangsuo/gate.jpg" alt="农讲所大门" loading="lazy" class="w-48 h-36 object-cover"></div>
+                    <p class="font-typewriter text-xs mt-1 text-center chalk-text-dim">农讲所大门</p>
+                </div>
+                <div class="board-photo relative cursor-pointer" style="transform: rotate(1.5deg);" data-src="./images/nongjiangsuo/classroom.jpg" data-title="教室旧址" data-desc="毛泽东讲课深入浅出，极具感染力。为解释“矫枉必须过正”的道理，他在黑板上画出三根竹子（向左弯、向右弯、直的），比喻要将弯曲的竹子扳直，必须向相反方向用力，形象地回击了对农民运动“过火”的指责。其课堂不仅学员座无虚席，甚至吸引了附近农民前来旁听。">
+                    <div class="pin pin-yellow"></div>
+                    <div class="bg-white p-2 pb-10 shadow-lg"><img src="./images/nongjiangsuo/classroom.jpg" alt="教室旧址" loading="lazy" class="w-48 h-36 object-cover"></div>
+                    <p class="font-typewriter text-xs mt-1 text-center chalk-text-dim">教室旧址</p>
+                </div>
+                <div class="board-photo relative cursor-pointer" style="transform: rotate(-1deg);" data-src="./images/nongjiangsuo/class.jpg" data-title="课程表" data-desc="毛泽东聘请了众多具有丰富革命经验的共产党员和国民党左派人士担任教员，如恽代英讲授《世界革命运动史》、瞿秋白讲授《共产主义ABC》、彭湃讲授《海陆丰农民运动》等。毛泽东本人是授课最多的教师，他主讲的《农民问题》占25个课时。">
+                    <div class="pin pin-green"></div>
+                    <div class="bg-white p-2 pb-10 shadow-lg"><img src="./images/nongjiangsuo/class.jpg" alt="课程表" loading="lazy" class="w-48 h-36 object-cover"></div>
+                    <p class="font-typewriter text-xs mt-1 text-center chalk-text-dim">课程表</p>
+                </div>
+                <div class="board-photo relative cursor-pointer" style="transform: rotate(2deg);" data-src="./images/nongjiangsuo/playground.jpg" data-title="操场遗迹" data-desc="讲习所的生活完全军事化。学员们身着戎装，每人配发一支汉阳造步枪和100发子弹，每日半天理论学习，半天军事操练。这种培养模式使学生们不仅懂得革命道理，更具备了实际的武装斗争能力。更重要的是，学员们在校期间便直接投身于激烈的革命斗争">
+                    <div class="pin pin-red"></div>
+                    <div class="bg-white p-2 pb-10 shadow-lg"><img src="./images/nongjiangsuo/playground.jpg" alt="操场遗迹" loading="lazy" class="w-48 h-36 object-cover"></div>
+                    <p class="font-typewriter text-xs mt-1 text-center chalk-text-dim">操场遗迹</p>
+                </div>
+                <div class="board-photo relative cursor-pointer" style="transform: rotate(-1.5deg);" data-src="./images/nongjiangsuo/chenlie.jpg" data-title="历史陈列" data-desc="在武昌农讲所筹办和运作期间，毛泽东身处附近的都府堤41号旧居，在杨开慧的协助下，于1927年2月奋笔疾书，完成了光辉著作《湖南农民运动考察报告》。这篇报告运用大量一手调查资料，有力论证了农民运动“好得很”而非“糟得很”，解决了中国革命的核心动力问题。这篇报告首先就是在农讲所的课堂上向学员和民众宣讲的，其思想通过这批骨干迅速传播开来，影响深远。">
+                    <div class="pin pin-yellow"></div>
+                    <div class="bg-white p-2 pb-10 shadow-lg"><img src="./images/nongjiangsuo/chenlie.jpg" alt="历史陈列" loading="lazy" class="w-48 h-36 object-cover"></div>
+                    <p class="font-typewriter text-xs mt-1 text-center chalk-text-dim">历史陈列</p>
+                </div>
+                <div class="board-photo relative cursor-pointer" style="transform: rotate(0.5deg);" data-src="./images/nongjiangsuo/photo.jpg" data-title="小组留影" data-desc="探访小组在农讲所前的合影留念。">
+                    <div class="pin pin-green"></div>
+                    <div class="bg-white p-2 pb-10 shadow-lg"><img src="./images/nongjiangsuo/photo.jpg" alt="小组留影" loading="lazy" class="w-48 h-36 object-cover"></div>
+                    <p class="font-typewriter text-xs mt-1 text-center chalk-text-dim">小组留影</p>
+                </div>
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 第三屏：勘读手记 -->
+    <div class="max-w-5xl mx-auto w-full px-8 py-12 scroll-section">
+        <div class="detail-section p-6 paper-breath">
+            <h3 class="font-typewriter text-xs mb-3 tracking-wider" style="color: var(--blood);">勘读手记</h3>
+            <div class="handwrite-text">
+            <p class="typewriter-reveal">理论与实践相结合是永恒的真理。讲习所的成功，根本在于它将马克思主义理论与中国农村的具体实际紧密结合。这种<span class="keyword-mark">“没有调查就没有发言权”</span>的求真精神，在今天依然是各项工作的根本遵循。</p>
+            <p class="typewriter-reveal">人民群众是历史的创造者。在革命遭遇质疑的低潮期，毛泽东等共产党人敏锐地认识到农民中蕴藏的巨大力量，并毅然投身于发动和组织农民的工作。这种相信群众、依靠群众的立场，是中国共产党根本宗旨的体现。</p>
+            <p class="typewriter-reveal">参观农讲所旧址，不仅是一次历史的回顾，更是一次思想的洗礼。它提醒着我们，今日中国的根基，正是由无数革命先辈在艰难探索中，用智慧、勇气和鲜血所铸就的。作为新时代青年，我们应当传承这份深入实际、求真务实、心系人民的革命精神，在新的时代征程中贡献自己的力量</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底栏 -->
+
+<!-- ==================== 馆区详情：旧居 ==================== -->
+<div id="detail-jiuju" class="view paper-bg scrollable">
+    <!-- 顶栏 -->
+    <div class="detail-bar detail-bar-top fixed top-0 left-0 right-0 z-40 flex items-center justify-between px-6 py-3">
+        <button class="detail-exit font-typewriter text-sm px-3 py-1 rounded transition-colors" style="color: var(--blood);">← 退出</button>
+        <span class="font-typewriter text-xs" style="color: rgba(240,224,192,0.8);">卷宗 02 / 04</span>
+    </div>
+
+    <div class="polaroid animate-in" style="right: 4%; top: 14%; width: 170px; --polaroid-rotate: rotate(2deg); transform: rotate(2deg);">
+        <div class="polaroid-tape" style="transform: translateX(-50%) rotate(3deg);"></div>
+        <img src="./images/jiuju/jiuju.jpg" alt="毛泽东旧居" style="height: 120px;">
+        <div class="polaroid-caption">毛泽东旧居</div>
+    </div>
+    <div class="side-decoration" style="left: 8px;">
+        <svg width="24" height="200" viewBox="0 0 24 200"><line x1="12" y1="0" x2="12" y2="200" stroke="#C43030" stroke-width="1" stroke-dasharray="4 8"/></svg>
+    </div>
+    <div class="side-decoration" style="right: 8px;">
+        <svg width="24" height="200" viewBox="0 0 24 200"><line x1="12" y1="0" x2="12" y2="200" stroke="#C43030" stroke-width="1" stroke-dasharray="4 8"/></svg>
+    </div>
+    <div class="corner-stamp" style="left: 12px; top: 60px;">WH-1927-002</div>
+    <div class="corner-stamp" style="right: 12px; bottom: 60px; transform: rotate(90deg);">绝密 · TOP SECRET</div>
+
+    <!-- 第一屏：案卷摘要 -->
+    <div class="flex-1 max-w-5xl mx-auto w-full px-8 pr-52 pt-8 pb-16 relative z-10 scroll-section">
+        <div class="file-header p-5 mb-6 flex items-start justify-between">
+            <div>
+                <div class="classification-bar mb-3">不忘初心 牢记使命</div>
+                <h2 class="font-title text-2xl mb-1" style="color: var(--ink-brown);">毛泽东旧居</h2>
+            </div>
+            <div class="stamp flex-shrink-0" style="width: 56px; height: 56px; font-size: 0.65rem;">02</div>
+        </div>
+        <div class="detail-section p-5">
+            <h3 class="font-typewriter text-xs mb-3 tracking-wider" style="color: var(--blood);">案卷摘要</h3>
+            <div class="summary-text">
+                <p>毛泽东同志旧居（都府堤41号）这里是全国重点文物保护单位，<span class="keyword-mark">青砖黛瓦</span>的传统民居，是1927年毛泽东、杨开慧一家的居所。朴素的院落没有奢华的装饰，却承载着厚重的革命记忆，无数革命志士在此往来，商议革命大事，见证了大革命后期的风云激荡。</p>
+            </div>
+        </div>
+        <div class="text-center mt-8">
+            <div class="inline-flex items-center gap-2 font-typewriter text-xs" style="color: rgba(61,43,31,0.4);">
+                <span>滚动查看物证影像 →</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="animation: bounce 2s infinite;"><path d="M8 2v10M4 8l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+        </div>
+    </div>
+
+    <!-- 第二屏：小黑板照片板 -->
+    <div class="w-full px-4 md:px-8 py-8 scroll-section-blackboard">
+        <div class="blackboard p-6 md:p-10 relative">
+            <h3 class="font-handwrite text-xl md:text-2xl mb-2 chalk-text relative z-10">旧居平面图 · 现场勘录</h3>
+            <div class="w-16 h-0.5 mb-6 chalk-line border-b-2 relative z-10"></div>
+            <div class="relative mx-auto" style="max-width: 700px;">
+                <svg viewBox="0 0 600 450" class="w-full" style="opacity: 0.4;">
+                    <rect x="20" y="20" width="560" height="410" fill="none" stroke="rgba(255,255,240,0.3)" stroke-width="2"/>
+                    <line x1="200" y1="20" x2="200" y2="260" stroke="rgba(255,255,240,0.3)" stroke-width="1.5"/>
+                    <line x1="400" y1="20" x2="400" y2="260" stroke="rgba(255,255,240,0.3)" stroke-width="1.5"/>
+                    <line x1="20" y1="260" x2="580" y2="260" stroke="rgba(255,255,240,0.3)" stroke-width="1.5"/>
+                    <line x1="300" y1="260" x2="300" y2="430" stroke="rgba(255,255,240,0.3)" stroke-width="1.5"/>
+                    <text x="110" y="145" text-anchor="middle" fill="rgba(255,255,240,0.4)" font-size="16" font-family="'Ma Shan Zheng', cursive">卧室</text>
+                    <text x="300" y="145" text-anchor="middle" fill="rgba(255,255,240,0.4)" font-size="16" font-family="'Ma Shan Zheng', cursive">书房</text>
+                    <text x="490" y="145" text-anchor="middle" fill="rgba(255,255,240,0.4)" font-size="16" font-family="'Ma Shan Zheng', cursive">展品2</text>
+                    <text x="160" y="355" text-anchor="middle" fill="rgba(255,255,240,0.4)" font-size="16" font-family="'Ma Shan Zheng', cursive">展品1</text>
+                    <text x="440" y="355" text-anchor="middle" fill="rgba(255,255,240,0.4)" font-size="16" font-family="'Ma Shan Zheng', cursive">人物简介墙</text>
+                </svg>
+                <div class="board-photo absolute cursor-pointer" style="top: 5%; left: 5%; transform: rotate(-3deg);" data-src="./images/jiuju/bedroom.jpg" data-title="卧室" data-desc="毛泽东与杨开慧居住的房间 屋内陈设简单质朴：老式木床、木桌木椅、煤油灯、茶壶茶杯，还原了1927年的生活场景。墙上悬挂着杨开慧与孩子的合影，玻璃展柜中陈列着当年的生活用品。毛泽东白天奔波于革命工作，夜晚就在这里伏案写作，杨开慧则默默协助他抄写文件、整理资料，在艰苦的环境里，夫妻二人并肩投身革命事业。">
+                    <div class="pin pin-red"></div>
+                    <div class="bg-white p-1.5 pb-7 shadow-lg"><img src="./images/jiuju/bedroom.jpg" alt="" loading="lazy" class="w-28 h-20 object-cover"></div>
+                </div>
+                <div class="board-photo absolute cursor-pointer" style="top: 5%; left: 38%; transform: rotate(2deg);" data-src="./images/jiuju/study.jpg" data-title="书房" data-desc="毛泽东同志在此撰写了《湖南农民运动考察报告》，对中国革命道路做出重大理论贡献。">
+                    <div class="pin pin-yellow"></div>
+                    <div class="bg-white p-1.5 pb-7 shadow-lg"><img src="./images/jiuju/study.jpg" alt="" loading="lazy" class="w-28 h-20 object-cover"></div>
+                </div>
+                <div class="board-photo absolute cursor-pointer" style="top: 5%; right: 5%; transform: rotate(-1deg);" data-src="./images/jiuju/paper.png" data-title="展品2" data-desc="1964年外文出版社泰文版：这份外文译本，见证了毛泽东的革命思想走向世界，体现了中国早期革命理论的国际传播，也反映出这份报告的深远历史价值。 ">
+                    <div class="pin pin-green"></div>
+                    <div class="bg-white p-1.5 pb-7 shadow-lg"><img src="./images/jiuju/paper.png" alt="" loading="lazy" class="w-28 h-20 object-cover"></div>
+                </div>
+                <div class="board-photo absolute cursor-pointer" style="bottom: 18%; left: 8%; transform: rotate(1.5deg);" data-src="./images/jiuju/book.jpg" data-title="展品1" data-desc="湖南农民运动考察报告》展品 1952年人民出版社中文版：这是新中国成立后正式出版的版本，封面印有毛泽东手书，是这份经典文献的重要实物见证，报告系统总结湖南农民运动的成就，确立了农民在革命中的地位。">
+                    <div class="pin pin-red"></div>
+                    <div class="bg-white p-1.5 pb-7 shadow-lg"><img src="./images/jiuju/book.jpg" alt="" loading="lazy" class="w-28 h-20 object-cover"></div>
+                </div>
+                <div class="board-photo absolute cursor-pointer" style="bottom: 18%; right: 8%; transform: rotate(-2deg);" data-src="./images/jiuju/wall.png" data-title="人物简介墙" data-desc="这面 “光辉永存” 人物墙，介绍了在这处旧居活动过的革命先辈与相关人物。这也是毛泽东与杨开慧一家最后团聚的地方，几个月后，大革命失败，他们被迫分离，这段温馨的家庭时光，也成为革命历史中一段珍贵的印记。">
+                    <div class="pin pin-yellow"></div>
+                    <div class="bg-white p-1.5 pb-7 shadow-lg"><img src="./images/jiuju/wall.png" alt="" loading="lazy" class="w-28 h-20 object-cover"></div>
+                </div>
+                <div class="board-photo absolute cursor-pointer" style="bottom: 3%; left: 38%; transform: rotate(0.5deg);" data-src="./images/jiuju/photo.jpg" data-title="小组留影" data-desc="探访小组在旧居前的合影留念。">
+                    <div class="pin pin-green"></div>
+                    <div class="bg-white p-1.5 pb-7 shadow-lg"><img src="./images/jiuju/photo.jpg" alt="" loading="lazy" class="w-28 h-20 object-cover"></div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- 第三屏：勘读手记 -->
+    <div class="max-w-5xl mx-auto w-full px-8 py-12 scroll-section">
+        <div class="detail-section p-6 paper-breath">
+            <h3 class="font-typewriter text-xs mb-3 tracking-wider" style="color: var(--blood);">勘读手记</h3>
+            <div class="handwrite-text">
+            <p class="typewriter-reveal">这次探访都府堤41号的经历，对我们小组触动很深。</p>
+            <p class="typewriter-reveal">首先，是感受<span class="stamp-highlight">平凡中的伟大</span>。走进他们的卧室、书房，你会发现房间里的陈设非常简陋，看不到任何奢华的装饰。就是在这样一张略显简陋的书桌上，毛泽东同志写出了照亮中国农民革命道路的重要著作。这让我们深刻体会到，<span class="keyword-mark">真正的力量来自于坚定的理想信念</span>，而非物质的优越。</p>
+            <p class="typewriter-reveal">其次，是感受<span class="stamp-highlight">革命伴侣的坚贞</span>。在画面中，毛泽东与杨开慧同志并肩研读的身影令人动容。在那个风云激荡的年代，一位是改变中国命运的思想者，一位是坚定的革命支持者，他们不仅是夫妻，更是志同道合的战友。杨开慧同志在湖南长沙的壮烈牺牲，更是为这段历史留下了感天动地的注脚。</p>
+            <p class="typewriter-reveal">最后，是激发<span class="stamp-highlight">吾辈青年的担当</span>。站在这里，看着这些泛黄的纸张和文物，我们作为新时代的青少年，仿佛听到了历史的回响。当年的“90后”、“00后”们（如青年毛泽东）正意气风发地指点江山。我们如今生活在他们用鲜血和生命换来的盛世，更应传承他们的求知精神，努力学习，为国家的未来贡献自己的智慧。</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!-- ==================== 馆区详情：五大会址 ==================== -->
+<div id="detail-wuda" class="view paper-bg scrollable">
+    <!-- 全屏时间线排序关卡 -->
+    <div class="timeline-gate fixed inset-0 z-50 flex items-center justify-center" data-id="wuda" style="background: #6A5F50;">
+        <div class="max-w-lg mx-auto px-6 text-center">
+            <button class="timeline-exit font-typewriter text-sm mb-6 px-4 py-1.5 rounded transition-colors" style="color: rgba(240,224,192,0.8); border: 1px solid rgba(240,224,192,0.6);" onmouseenter="this.style.color='rgba(240,224,192,0.9)';this.style.borderColor='rgba(240,224,192,0.8)'" onmouseleave="this.style.color='rgba(240,224,192,0.8)';this.style.borderColor='rgba(240,224,192,0.6)'">← 返回路线</button>
+            <div class="stamp mx-auto mb-6" style="width: 60px; height: 60px; font-size: 0.7rem;">03</div>
+            <h2 class="font-title text-2xl mb-2" style="color: var(--paper-gold);">中共五大会址</h2>
+            <p class="font-typewriter text-sm mb-8 tracking-wider" style="color: rgba(240,224,192,0.6);">⚡ 情报验证 · 排列正确时间线</p>
+
+            <div class="timeline-item-pool flex flex-wrap gap-3 mb-6 justify-center min-h-[44px]">
+                <div class="timeline-item font-typewriter text-sm px-4 py-2.5 rounded cursor-move" style="background: rgba(240,224,192,0.18); border: 1px solid rgba(240,224,192,0.6); color: var(--paper-gold);" data-order="1" draggable="true">提出民主集中制原则</div>
+                <div class="timeline-item font-typewriter text-sm px-4 py-2.5 rounded cursor-move" style="background: rgba(240,224,192,0.18); border: 1px solid rgba(240,224,192,0.6); color: var(--paper-gold);" data-order="3" draggable="true">紧急转移</div>
+                <div class="timeline-item font-typewriter text-sm px-4 py-2.5 rounded cursor-move" style="background: rgba(240,224,192,0.18); border: 1px solid rgba(240,224,192,0.6); color: var(--paper-gold);" data-order="0" draggable="true">五大开幕</div>
+                <div class="timeline-item font-typewriter text-sm px-4 py-2.5 rounded cursor-move" style="background: rgba(240,224,192,0.18); border: 1px solid rgba(240,224,192,0.6); color: var(--paper-gold);" data-order="2" draggable="true">选举中央监察委员会</div>
+            </div>
+            <div class="flex items-center gap-2 mb-6 max-w-md mx-auto">
+                <div class="h-0.5 flex-1" style="background: var(--blood); opacity: 0.4;"></div>
+                <span class="font-typewriter text-xs" style="color: var(--blood); opacity: 0.6;">早 → 晚</span>
+                <div class="h-0.5 flex-1" style="background: var(--blood); opacity: 0.4;"></div>
+            </div>
+            <div class="flex gap-3 mb-6 max-w-md mx-auto">
+                <div class="timeline-slot flex-1 min-h-[48px] rounded" style="border: 2px dashed rgba(240,224,192,0.6);"></div>
+                <div class="timeline-slot flex-1 min-h-[48px] rounded" style="border: 2px dashed rgba(240,224,192,0.6);"></div>
+                <div class="timeline-slot flex-1 min-h-[48px] rounded" style="border: 2px dashed rgba(240,224,192,0.6);"></div>
+                <div class="timeline-slot flex-1 min-h-[48px] rounded" style="border: 2px dashed rgba(240,224,192,0.6);"></div>
+            </div>
+            <button class="timeline-submit font-typewriter text-sm px-6 py-2 rounded" style="background: var(--blood); color: #fff;">提交验证</button>
+            <div class="timeline-result font-typewriter text-sm mt-4" style="min-height: 24px;"></div>
+        </div>
+    </div>
+
+    <div class="polaroid animate-in" style="right: 3%; top: 13%; width: 180px; --polaroid-rotate: rotate(-2deg); transform: rotate(-2deg);">
+        <div class="polaroid-tape" style="transform: translateX(-50%) rotate(-4deg);"></div>
+        <img src="./images/huizhi/huizhi.jpg" alt="五大会址" style="height: 130px;">
+        <div class="polaroid-caption">中共五大会址</div>
+    </div>
+    <div class="side-decoration" style="left: 8px;">
+        <svg width="24" height="200" viewBox="0 0 24 200"><line x1="12" y1="0" x2="12" y2="200" stroke="#C43030" stroke-width="1" stroke-dasharray="4 8"/></svg>
+    </div>
+    <div class="side-decoration" style="right: 8px;">
+        <svg width="24" height="200" viewBox="0 0 24 200"><line x1="12" y1="0" x2="12" y2="200" stroke="#C43030" stroke-width="1" stroke-dasharray="4 8"/></svg>
+    </div>
+    <div class="corner-stamp" style="left: 12px; top: 60px;">WH-1927-003</div>
+    <div class="corner-stamp" style="right: 12px; bottom: 60px; transform: rotate(90deg);">不忘初心 牢记使命</div>
+
+    <div class="detail-bar detail-bar-top fixed top-0 left-0 right-0 z-40 flex items-center justify-between px-6 py-3">
+        <button class="detail-exit font-typewriter text-sm px-3 py-1 rounded transition-colors" style="color: var(--blood);">← 退出</button>
+        <span class="font-typewriter text-xs" style="color: rgba(240,224,192,0.8);">卷宗 03 / 04</span>
+    </div>
+
+    <!-- 第一屏：案卷摘要 -->
+    <div class="flex-1 max-w-5xl mx-auto w-full px-8 pr-52 pt-8 pb-16 relative z-10 scroll-section">
+        <div class="file-header p-5 mb-6 flex items-start justify-between">
+            <div>
+                <div class="classification-bar mb-3">不忘初心 牢记使命</div>
+                <h2 class="font-title text-2xl mb-1" style="color: var(--ink-brown);">中共五大会址</h2>
+            </div>
+            <div class="stamp flex-shrink-0" style="width: 56px; height: 56px; font-size: 0.65rem;">03</div>
+        </div>
+        <div class="detail-section p-5">
+            <h3 class="font-typewriter text-xs mb-3 tracking-wider" style="color: var(--blood);">案卷摘要</h3>
+            <div class="summary-text">
+                <p>中共五大于1927年4月27日到5月9日在武汉举行，此时蒋介石发动<span class="keyword-mark">四一二反革命政变</span>，国民大革命失败，国共第一次合作破裂，国民党右派逐渐建立了专制独裁的统治。面对国民党的大肆屠杀，中国共产党吸取大革命失败的教训，总结革命经验，于湖北武汉召开中共五大。五大成员有以中共为代表的陈独秀和以共产国际为代表的罗易。<span class="margin-note">关键背景</span>这次会议旨在确定党在这一危急时期的任务，并纠正陈独秀的右倾机会主义错误。</p>
+            </div>
+        </div>
+        <div class="text-center mt-8">
+            <div class="inline-flex items-center gap-2 font-typewriter text-xs" style="color: rgba(61,43,31,0.4);">
+                <span>滚动查看物证影像 →</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="animation: bounce 2s infinite;"><path d="M8 2v10M4 8l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+        </div>
+    </div>
+
+    <!-- 第二屏：小黑板照片板 -->
+    <div class="w-full px-4 md:px-8 py-8 scroll-section-blackboard">
+        <div class="blackboard p-6 md:p-10 relative">
+            <h3 class="font-handwrite text-xl md:text-2xl mb-2 chalk-text relative z-10">物证影像</h3>
+            <div class="w-16 h-0.5 mb-6 chalk-line border-b-2 relative z-10"></div>
+            <div class="flex flex-wrap gap-5 justify-center relative z-10">
+                <div class="board-photo relative cursor-pointer" style="transform: rotate(1deg);" data-src="./images/huizhi/huizhi.jpg" data-title="五大会场" data-desc="中共五大会址，陈独秀蔡和森等中共代表在此召开五大，会议强调了争取无产阶级领导权、建立革命民主政权和实行土地革命的重要性，这为八七会议提出实行土地革命，武装反抗国民党反动统治提供了思想指导">
+                    <div class="pin pin-yellow"></div>
+                    <div class="bg-white p-2 pb-10 shadow-lg"><img src="./images/huizhi/huizhi.jpg" alt="五大会场" loading="lazy" class="w-48 h-36 object-cover"></div>
+                    <p class="font-typewriter text-xs mt-1 text-center chalk-text-dim">五大会场</p>
+                </div>
+                <div class="board-photo relative cursor-pointer" style="transform: rotate(-2deg);" data-src="./images/huizhi/huichang.jpg" data-title="会议旧址" data-desc="五大第一次确立了“民主集中制作为党的根本组织原则。但是五大虽批评陈独秀右倾主义错误，但并未认识其本质错误，对于土地革命等措施依旧停留在纸面上，并未落实到实处。">
+                    <div class="pin pin-red"></div>
+                    <div class="bg-white p-2 pb-10 shadow-lg"><img src="./images/huizhi/huichang.jpg" alt="会议旧址" loading="lazy" class="w-48 h-36 object-cover"></div>
+                    <p class="font-typewriter text-xs mt-1 text-center chalk-text-dim">会议旧址</p>
+                </div>
+                <div class="board-photo relative cursor-pointer" style="transform: rotate(1.5deg);" data-src="./images/huizhi/zhengwu.jpg" data-title="代表证物" data-desc="这幅图非常有意思，是中共的党旗和国民党的青天白日旗（青天白日旗是辛亥革命时期的革命旗帜，后为中国国民党的党旗）同时出现在中共五大会址，并且同时出现了孙中山（国民党代表人物）和列宁（共产主义代表人物）的照片，这不仅反映了五大召开的背景（国共第一次合作，国共关系），也揭露了五大中中共党员对于无产阶级在革命中的领导权的深刻认识，但也对国民政府仍抱有幻想，并未全面认识叛变革命的危险性。后续在八七会议中对此有重大突破。">
+                    <div class="pin pin-green"></div>
+                    <div class="bg-white p-2 pb-10 shadow-lg"><img src="./images/huizhi/zhengwu.jpg" alt="代表证物" loading="lazy" class="w-48 h-36 object-cover"></div>
+                    <p class="font-typewriter text-xs mt-1 text-center chalk-text-dim">代表证物</p>
+                </div>
+
+                <div class="board-photo relative cursor-pointer" style="transform: rotate(2deg);" data-src="./images/huizhi/heroes.jpg" data-title="杰出代表" data-desc="这张图片反映了中国共产党自从1921中共一大建党，二大建钢，三大国共合作，四大革命的2发展历史，中共五大是党面对国民党右派屠杀政策下一次关乎党的存亡的关键会议。">
+                    <div class="pin pin-red"></div>
+                    <div class="bg-white p-2 pb-10 shadow-lg"><img src="./images/huizhi/heroes.jpg" alt="杰出代表" loading="lazy" class="w-48 h-36 object-cover"></div>
+                    <p class="font-typewriter text-xs mt-1 text-center chalk-text-dim">杰出代表</p>
+                </div>
+                <div class="board-photo relative cursor-pointer" style="transform: rotate(2deg);" data-src="./images/huizhi/spot.jpg" data-title="会场2" data-desc="五大第一次确立了“民主集中制作为党的根本组织原则。但是五大虽批评陈独秀右倾主义错误，但并未认识其本质错误，对于土地革命等措施依旧停留在纸面上，并未落实到实处。">
+                    <div class="pin pin-red"></div>
+                    <div class="bg-white p-2 pb-10 shadow-lg"><img src="./images/huizhi/spot.jpg" alt="会场2" loading="lazy" class="w-48 h-36 object-cover"></div>
+                    <p class="font-typewriter text-xs mt-1 text-center chalk-text-dim">会场2</p>
+                </div>
+                <div class="board-photo relative cursor-pointer" style="transform: rotate(-0.5deg);" data-src="./images/huizhi/photo.jpg" data-title="小组留影" data-desc="探访小组在五大会址前的合影留念。">
+                    <div class="pin pin-green"></div>
+                    <div class="bg-white p-2 pb-10 shadow-lg"><img src="./images/huizhi/photo.jpg" alt="小组留影" loading="lazy" class="w-48 h-36 object-cover"></div>
+                    <p class="font-typewriter text-xs mt-1 text-center chalk-text-dim">小组留影</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 第三屏：勘读手记 -->
+    <div class="max-w-5xl mx-auto w-full px-8 py-12 scroll-section">
+        <div class="detail-section p-6 paper-breath">
+            <h3 class="font-typewriter text-xs mb-3 tracking-wider" style="color: var(--blood);">勘读手记</h3>
+            <div class="handwrite-text">
+            <p class="typewriter-reveal">对于中共五大，我们的看法是：首先我们要肯定其具有历史的进步意义，无论是党对于无产阶级革命的认识还是对对于革命路线的探索都具有重要的意义，但是我们也需要认识到<span class="keyword-mark">中共五大仍受陈独秀右倾主义错误思想的影响</span>，大会未能对当时的严峻局势作出清醒的判断，也未能提出如何建立党领导的革命武装等有效具体的措施来挽救时局，<span class="stamp-highlight">大部分举措只停留在纸面上</span>，并未真正的应用于实践中。</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!-- ==================== 馆区详情：纪检馆 ==================== -->
+<div id="detail-jijian" class="view paper-bg scrollable">
+    <div class="detail-bar detail-bar-top fixed top-0 left-0 right-0 z-40 flex items-center justify-between px-6 py-3">
+        <button class="detail-exit font-typewriter text-sm px-3 py-1 rounded transition-colors" style="color: var(--blood);">← 退出</button>
+        <span class="font-typewriter text-xs" style="color: rgba(240,224,192,0.8);">卷宗 04 / 04</span>
+    </div>
+
+    <div class="polaroid animate-in" style="right: 4%; top: 12%; width: 170px; --polaroid-rotate: rotate(3deg); transform: rotate(3deg);">
+        <div class="polaroid-tape" style="transform: translateX(-50%) rotate(1deg);"></div>
+        <img src="./images/jijianguan/jijianguan.jpg" alt="纪检馆" style="height: 120px;">
+        <div class="polaroid-caption">纪律建设陈列馆</div>
+    </div>
+    <div class="side-decoration" style="left: 8px;">
+        <svg width="24" height="200" viewBox="0 0 24 200"><line x1="12" y1="0" x2="12" y2="200" stroke="#C43030" stroke-width="1" stroke-dasharray="4 8"/></svg>
+    </div>
+    <div class="side-decoration" style="right: 8px;">
+        <svg width="24" height="200" viewBox="0 0 24 200"><line x1="12" y1="0" x2="12" y2="200" stroke="#C43030" stroke-width="1" stroke-dasharray="4 8"/></svg>
+    </div>
+    <div class="corner-stamp" style="left: 12px; top: 60px;">WH-1927-004</div>
+    <div class="corner-stamp" style="right: 12px; bottom: 60px; transform: rotate(90deg);">绝密 · TOP SECRET</div>
+
+    <!-- 第一屏：案卷摘要 -->
+    <div class="flex-1 max-w-5xl mx-auto w-full px-8 pr-52 pt-8 pb-16 relative z-10 scroll-section">
+        <div class="file-header p-5 mb-6 flex items-start justify-between">
+            <div>
+                <div class="classification-bar mb-3">不忘初心 牢记使命</div>
+                <h2 class="font-title text-2xl mb-1" style="color: var(--ink-brown);">纪律建设历史陈列馆</h2>
+            </div>
+            <div class="stamp flex-shrink-0" style="width: 56px; height: 56px; font-size: 0.65rem;">04</div>
+        </div>
+        <div class="detail-section p-5">
+            <h3 class="font-typewriter text-xs mb-3 tracking-wider" style="color: var(--blood);">案卷摘要</h3>
+            <div class="summary-text">
+                <p>中国共产党纪律建设历史陈列馆于2019年建成开放，是依托中共五大会址、<span class="keyword-mark">首个中央监察委员会诞生地</span>打造的专题展馆。展馆以百年纪律建设为主线，分为“创立与探索”“推进与曲折”“恢复与发展”“新时代新征程”四大板块，系统梳理了党从革命、建设到改革时期从严管党治党的发展脉络。</p>
+            </div>
+        </div>
+        <div class="text-center mt-8">
+            <div class="inline-flex items-center gap-2 font-typewriter text-xs" style="color: rgba(61,43,31,0.4);">
+                <span>滚动查看物证影像 →</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="animation: bounce 2s infinite;"><path d="M8 2v10M4 8l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+        </div>
+    </div>
+
+    <!-- 第二屏：小黑板照片板 -->
+    <div class="w-full px-4 md:px-8 py-8 scroll-section-blackboard">
+        <div class="blackboard p-6 md:p-10 relative">
+            <h3 class="font-handwrite text-xl md:text-2xl mb-2 chalk-text relative z-10">物证影像</h3>
+            <div class="w-16 h-0.5 mb-6 chalk-line border-b-2 relative z-10"></div>
+            <div class="flex flex-wrap gap-5 justify-center relative z-10">
+                <div class="board-photo relative cursor-pointer" style="transform: rotate(-1.5deg);" data-src="./images/jijianguan/hall.jpg" data-title="陈列馆大厅" data-desc="马克思主义建党学说从诞生之初，就将 “铁的纪律” 作为无产阶级政党的生命线。马克思、恩格斯在创建共产主义者同盟时，就明确提出 “所有盟员必须服从同盟的一切决议”；列宁在领导布尔什维克革命中，进一步强调 “无产阶级实现无条件的集中和极严格的纪律，是战胜资产阶级的基本条件之一”。这些论述，奠定了无产阶级政党纪律建设的理论基石，也成为中国共产党纪律建设的思想源头。">
+                    <div class="pin pin-green"></div>
+                    <div class="bg-white p-2 pb-10 shadow-lg"><img src="./images/jijianguan/hall.jpg" alt="陈列馆大厅" loading="lazy" class="w-48 h-36 object-cover"></div>
+                    <p class="font-typewriter text-xs mt-1 text-center chalk-text-dim">陈列馆大厅</p>
+                </div>
+                <div class="board-photo relative cursor-pointer" style="transform: rotate(2deg);" data-src="./images/jijianguan/wenxian.jpg" data-title="历史文献" data-desc="建党前后，先进知识分子以笔为炬，推动纪律思想在中国大地生根发芽。1921 年的《共产党》月刊系统介绍列宁建党学说，明确提出无产阶级政党的组织纪律原则，为各地共产主义小组建设提供了思想指引；1923 年出版的《资本主义与社会主义》译著，则为早期革命者辨析社会道路、理解阶级政党使命提供了理论参考。这些泛黄的书页，正是党的纪律建设思想从理论走向实践的起点，也让 “纪律建党” 成为早期共产党人的共识。">
+                    <div class="pin pin-red"></div>
+                    <div class="bg-white p-2 pb-10 shadow-lg"><img src="./images/jijianguan/wenxian.jpg" alt="历史文献" loading="lazy" class="w-48 h-36 object-cover"></div>
+                    <p class="font-typewriter text-xs mt-1 text-center chalk-text-dim">历史文献</p>
+                </div>
+                <div class="board-photo relative cursor-pointer" style="transform: rotate(-0.5deg);" data-src="./images/jijianguan/huiyi.jpg" data-title="首届监委" data-desc="1927 年，中共五大在武汉召开，成为党的纪律建设的里程碑。在大革命面临失败危机、党内思想混乱、组织涣散的背景下，这次会议选举产生了首届中央监察委员会—— 党的历史上第一个专门的纪律检查机构，标志着党的纪律建设从思想原则走向制度化、组织化的新阶段。首届中监委的 10 位委员以 “对党忠诚、严守纪律” 为誓言，在白色恐怖中开展工作，其中 8 位委员先后为革命牺牲，用生命诠释了纪律的重量，也开创了党内监督的先河。">
+                    <div class="pin pin-yellow"></div>
+                    <div class="bg-white p-2 pb-10 shadow-lg"><img src="./images/jijianguan/huiyi.jpg" alt="首届监委" loading="lazy" class="w-48 h-36 object-cover"></div>
+                    <p class="font-typewriter text-xs mt-1 text-center chalk-text-dim">首届监委</p>
+                </div>
+                <div class="board-photo relative cursor-pointer" style="transform: rotate(-2deg);" data-src="./images/jijianguan/jijianguan.jpg" data-title="进京赶考" data-desc="1949 年，中共中央从西柏坡进驻北平，开启 “进京赶考” 的伟大征程，也为二十八年新民主主义革命的纪律探索之路画上圆满句号。历经风雨淬炼，中国共产党在长期革命斗争中形成的严明纪律、优良作风、纯洁品格，成为党攻坚克难、赢得民心、夺取革命最终胜利的核心密码。">
+                    <div class="pin pin-red"></div>
+                    <div class="bg-white p-2 pb-10 shadow-lg"><img src="./images/jijianguan/jijianguan.jpg" alt="进京赶考" loading="lazy" class="w-48 h-36 object-cover"></div>
+                    <p class="font-typewriter text-xs mt-1 text-center chalk-text-dim">进京赶考</p>
+                </div>
+                <div class="board-photo relative cursor-pointer" style="transform: rotate(0.5deg);" data-src="./images/jijianguan/photo.jpg" data-title="小组留影" data-desc="探访小组在纪检馆前的合影留念。">
+                    <div class="pin pin-yellow"></div>
+                    <div class="bg-white p-2 pb-10 shadow-lg"><img src="./images/jijianguan/photo.jpg" alt="小组留影" loading="lazy" class="w-48 h-36 object-cover"></div>
+                    <p class="font-typewriter text-xs mt-1 text-center chalk-text-dim">小组留影</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 第三屏：勘读手记 -->
+    <div class="max-w-5xl mx-auto w-full px-8 py-12 scroll-section">
+        <div class="detail-section p-6 paper-breath">
+            <h3 class="font-typewriter text-xs mb-3 tracking-wider" style="color: var(--blood);">勘读手记</h3>
+            <div class="handwrite-text">
+            <p class="typewriter-reveal">1921至1949年的创立与探索阶段，是党的纪律建设的关键奠基时期。艰苦的革命环境中，党逐步探索纪律建设路径，搭建监督体系、锤炼优良作风，积累了宝贵的治党实践经验。这一时期形成的纪律理念与制度雏形，有力保障了新民主主义革命胜利，为党后续纪律建设与自我革新筑牢根基，是<span class="keyword-mark">百年从严治党的重要源头</span>。</p>
+            <p class="typewriter-reveal">随着中国近代史落下帷幕，民族独立、人民解放的夙愿终成现实，党依靠铁的纪律凝聚起磅礴革命力量，带领中国人民彻底告别屈辱过往，昂首迈向独立自主、充满希望的崭新中国，为接续开启全新的历史征程奠定了坚实根基。从第一个中央监察委员会到今天的全面从严治党，<span class="stamp-highlight">铁的纪律铸就了铁的信仰</span>。</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!-- ==================== 致谢区 ==================== -->
+<div id="credits" class="view wood-bg items-center justify-center">
+    <div class="absolute inset-0 pointer-events-none" style="background: radial-gradient(ellipse at 50% 50%, rgba(196,48,48,0.06) 0%, transparent 50%);"></div>
+    <div class="text-center max-w-lg mx-auto px-6 relative z-10">
+        <div class="detail-section p-10">
+            <div class="font-typewriter text-xs tracking-[0.5em] mb-6" style="color: rgba(61,43,31,0.6);">ARCHIVE CLOSED</div>
+            <h2 class="font-title text-3xl mb-6" style="color: var(--ink-brown); letter-spacing: 0.1em;">卷宗归档</h2>
+            <div class="route-title-line mx-auto mb-8"></div>
+
+            <p class="font-typewriter text-sm mb-5" style="color: rgba(61,43,31,0.7);">本次勘读由以下探员完成</p>
+
+            <div class="space-y-3 mb-8">
+                <p class="font-typewriter text-base" style="color: var(--ink-brown);">探员 01 · 陈钰霖</p>
+                <p class="font-typewriter text-base" style="color: var(--ink-brown);">探员 02 · 路岩城</p>
+                <p class="font-typewriter text-base" style="color: var(--ink-brown);">探员 03 · 潘睿希</p>
+                <p class="font-typewriter text-base" style="color: var(--ink-brown);">探员 04 · 翁怀韬</p>
+                <p class="font-typewriter text-base" style="color: var(--ink-brown);">探员 05 · 刘圣炜</p>
+                <p class="font-typewriter text-base" style="color: var(--ink-brown);">探员 06 · 赵奕博</p>
+            </div>
+
+            <div class="w-24 h-px mx-auto mb-6" style="background: rgba(61,43,31,0.15);"></div>
+
+            <p class="font-typewriter text-sm mb-2" style="color: rgba(61,43,31,0.55);">指导教师：陈梅</p>
+            <p class="font-typewriter text-sm mb-8" style="color: rgba(61,43,31,0.55);">2508班 · 中国近现代史纲要 · 小组实践成果</p>
+
+            <div id="credits-stamp" class="stamp mx-auto" style="width: 80px; height: 80px; font-size: 1rem;">绝密</div>
+        </div>
+
+        <button class="mt-8 font-typewriter text-sm px-6 py-2 rounded transition-colors" style="color: rgba(61,43,31,0.7); border: 1px solid rgba(61,43,31,0.25);" onmouseenter="this.style.color='var(--ink-brown)';this.style.borderColor='rgba(61,43,31,0.5)'" onmouseleave="this.style.color='rgba(61,43,31,0.7)';this.style.borderColor='rgba(61,43,31,0.25)'" onclick="App.switchView('credits', 'route', 'slide-right')">
+            ← 返回路线
+        </button>
+    </div>
+
+    <div class="absolute bottom-4 left-0 right-0 flex items-center justify-center gap-4 z-10" style="font-size: 12px; color: rgba(200,180,140,0.5);">
+        <a href="https://beian.miit.gov.cn/" rel="noreferrer" target="_blank" style="color: rgba(200,180,140,0.5); text-decoration: none;">豫ICP备2026021370号</a>
+        <span style="color: rgba(200,180,140,0.3);">|</span>
+        <a href="https://beian.mps.gov.cn/#/query/webSearch?code=41152202000242" rel="noreferrer" target="_blank" style="color: rgba(200,180,140,0.5); text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
+            <img src="./images/beian.png" alt="公安备案" style="width: 14px; height: 14px;">
+            豫公网安备41152202000242号
+        </a>
+    </div>
+</div>
+
+<!-- ==================== 照片弹窗 ==================== -->
+<div id="photo-modal" class="fixed inset-0 z-50" style="display: none;">
+    <div class="modal-overlay absolute inset-0" style="background: rgba(10,8,5,0.94);"></div>
+    <button class="modal-close absolute top-5 right-5 w-10 h-10 flex items-center justify-center rounded-full z-50 text-lg cursor-pointer" style="background: var(--blood); color: #fff; border: none; line-height: 1;">✕</button>
+    <div class="modal-slides absolute inset-0 overflow-hidden"></div>
+    <div class="modal-slide-counter absolute bottom-6 left-1/2 -translate-x-1/2 z-50 font-typewriter text-sm" style="color: rgba(255,255,240,0.4);"></div>
+</div>
+
+<style>
+#lock-panel.show {
+    display: flex !important;
+    animation: lockPanelIn 0.5s ease-out;
+}
+
+#lock-panel.unlocked {
+    animation: lockOpen 0.8s ease-out forwards;
+}
+
+#lock-panel.shake {
+    animation: shake 0.4s ease-in-out;
+}
+
+#combo-dial {
+    transition: none;
+}
+
+#dial-number {
+    transition: transform 0.08s ease-out;
+}
+
+@keyframes lockPanelIn {
+    from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(-50%) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(-50%) scale(1);
+    }
+}
+
+@keyframes lockOpen {
+    0% { transform: translateX(-50%) translateY(-50%) scale(1); }
+    30% { transform: translateX(-50%) translateY(-50%) scale(1.02); }
+    100% { transform: translateX(-50%) translateY(-50%) scale(0.95); opacity: 0; }
+}
+
+#photo-modal.show {
+    display: flex !important;
+    animation: fadeInUp 0.4s ease-out;
+}
+
+.timeline-item.wrong {
+    animation: shake 0.3s ease-in-out;
+    border-color: var(--blood) !important;
+}
+
+.timeline-slot.drag-over {
+    background: rgba(155, 34, 34, 0.1);
+    border-color: var(--blood) !important;
+    border-style: solid !important;
+}
+
+.timeline-result.correct::after {
+    content: '✓ 情报确认';
+    color: var(--stamp-green);
+    font-family: 'Noto Serif SC', serif;
+    font-weight: 700;
+    font-size: 1.2rem;
+    animation: stampDown 0.6s ease-out;
+}
+
+.timeline-result.wrong::after {
+    content: '✗ 情报有误，请重新排列';
+    color: var(--blood);
+}
+
+.anim-slide-left-out {
+    animation: slideOutLeft 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.anim-slide-left-in {
+    animation: slideInRight 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.anim-slide-right-out {
+    animation: slideOutRight 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.anim-slide-right-in {
+    animation: slideInLeft 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.anim-zoom-in-out {
+    animation: zoomOut 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.anim-zoom-in-in {
+    animation: zoomIn 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.anim-flip-right-out {
+    animation: flipOutLeft 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.anim-flip-right-in {
+    animation: flipInRight 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.anim-flip-left-out {
+    animation: flipOutRight 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.anim-flip-left-in {
+    animation: flipInLeft 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes slideOutLeft {
+    to { transform: translateX(-100%); opacity: 0; }
+}
+
+@keyframes slideInRight {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slideOutRight {
+    to { transform: translateX(100%); opacity: 0; }
+}
+
+@keyframes slideInLeft {
+    from { transform: translateX(-100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes zoomOut {
+    to { transform: scale(0.95); opacity: 0; }
+}
+
+@keyframes zoomIn {
+    from { transform: scale(1.05); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes flipOutLeft {
+    to { transform: translateX(-30%) rotateY(-15deg); opacity: 0; }
+}
+
+@keyframes flipInRight {
+    from { transform: translateX(30%) rotateY(15deg); opacity: 0; }
+    to { transform: translateX(0) rotateY(0); opacity: 1; }
+}
+
+@keyframes flipOutRight {
+    to { transform: translateX(30%) rotateY(15deg); opacity: 0; }
+}
+
+@keyframes flipInLeft {
+    from { transform: translateX(-30%) rotateY(-15deg); opacity: 0; }
+    to { transform: translateX(0) rotateY(0); opacity: 1; }
+}
+
+@media (max-width: 768px) {
+    .route-card {
+        width: 150px !important;
+        height: 210px !important;
+    }
+    .board-photo .bg-white div {
+        width: 140px !important;
+        height: 105px !important;
+    }
+    #photo-modal .relative {
+        width: 90vw;
+        max-width: none;
+    }
+}
+</style>
+
+<script src="js/main.js?v=11"></script>
+</body>
+</html>
